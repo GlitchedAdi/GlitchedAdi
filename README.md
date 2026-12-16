@@ -1,23 +1,23 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EMPI69/EMPI69/main/dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EMPI69/EMPI69/main/light.svg">
-    <img alt="Aditya Mishra" src="https://raw.githubusercontent.com/EMPI69/EMPI69/main/light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GlitchedAdi/GlitchedAdi/main/dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GlitchedAdi/GlitchedAdi/main/light.svg">
+    <img alt="Aditya Mishra" src="https://raw.githubusercontent.com/GlitchedAdi/GlitchedAdi/main/light.svg">
   </picture>
 </div>
 
 ###
 
 <div align="center">
-  <img width="100%" src="https://streak-stats.demolab.com/?user=EMPI69&hide_border=true&background=0A101F&stroke=22D3EE&ring=A78BFA&fire=10B981&currStreakLabel=22D3EE&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&titleColor=22D3EE&card_width=1180" alt="streak" />
+  <img width="100%" src="https://streak-stats.demolab.com/?user=GlitchedAdi&hide_border=true&background=0A101F&stroke=22D3EE&ring=A78BFA&fire=10B981&currStreakLabel=22D3EE&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&titleColor=22D3EE&card_width=1180" alt="streak" />
   <br/>
-  <img width="49%" src="https://github-readme-stats-swart-two-78.vercel.app/api?username=EMPI69&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=94A3B8&bg_color=0A101F" alt="GitHub stats" />
-  <img width="49%" src="https://github-readme-stats-swart-two-78.vercel.app/api/top-langs/?username=EMPI69&layout=compact&langs_count=8&hide_border=true&title_color=22D3EE&text_color=94A3B8&bg_color=0A101F" alt="Top languages" />
+  <img width="49%" src="https://github-readme-stats-swart-two-78.vercel.app/api?username=GlitchedAdi&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=94A3B8&bg_color=0A101F" alt="GitHub stats" />
+  <img width="49%" src="https://github-readme-stats-swart-two-78.vercel.app/api/top-langs/?username=GlitchedAdi&layout=compact&langs_count=8&hide_border=true&title_color=22D3EE&text_color=94A3B8&bg_color=0A101F" alt="Top languages" />
 </div>
 
 ###
 
-![snake gif](https://github.com/EMPI69/EMPI69/blob/output/github-snake-dark.svg)
+![snake gif](https://raw.githubusercontent.com/GlitchedAdi/GlitchedAdi/output/github-snake-dark.svg)
 
 ###
 
@@ -34,7 +34,7 @@
     <img src="https://img.shields.io/badge/Email-0A101F?style=for-the-badge&logo=gmail&logoColor=10B981&labelColor=0A101F" alt="Email" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://empi69.github.io/Portfolio/">
+  <a href="https://glitchedadi.github.io/Portfolio/">
     <img src="https://img.shields.io/badge/Portfolio-0A101F?style=for-the-badge&logo=googlechrome&logoColor=22D3EE&labelColor=0A101F" alt="Portfolio" />
   </a>
 </div>
